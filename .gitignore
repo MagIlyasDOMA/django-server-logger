@@ -1,0 +1,4 @@
+main.py
+build/
+dist/
+django_server_logger.egg-info/
