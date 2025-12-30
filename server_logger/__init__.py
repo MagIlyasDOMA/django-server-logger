@@ -2,7 +2,7 @@ import sys, subprocess, argparse, os
 from server_logger.utils import get_ipv4_addresses, files_exists
 from pathlib import Path
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __all__ = ['main', '__version__']
 
 
